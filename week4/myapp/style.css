@@ -56,3 +56,6 @@ a { color: var(--text); }
 
 .theme { position: fixed; top: 1rem; right: 1rem; }
 
+label {
+  font-weight: bold;
+}
